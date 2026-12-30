@@ -9,10 +9,10 @@ I'm interested in practical **AI applications**, **Android development**, and **
 ## Featured projects
 
 <p align="center">
-<a href="https://github.com/SNavudeepRamcharan/Battery-usage-"><img src="./assets/battery.svg" width="48%" alt="Battery Insight — Battery and charging analytics" /></a>
-<a href="https://github.com/SNavudeepRamcharan/NEXT-Ai-V3"><img src="./assets/next.svg" width="48%" alt="Next AI — Mobile AI chat and model selection" /></a>
-<a href="https://github.com/SNavudeepRamcharan/Free-Fire-Sensi-APP"><img src="./assets/sensi.svg" width="48%" alt="SensiForge — Device-based sensitivity profiles" /></a>
-<a href="https://github.com/SNavudeepRamcharan/quiz"><img src="./assets/quiz.svg" width="48%" alt="Quiz System — Web quiz interface and score tracking" /></a>
+<a href="https://github.com/SNavudeepRamcharan/Battery-usage-"><img src="./assets/battery-card.svg" width="48%" alt="Battery Insight — Battery and charging analytics" /></a>
+<a href="https://github.com/SNavudeepRamcharan/NEXT-Ai-V3"><img src="./assets/next-card.svg" width="48%" alt="Next AI — Mobile AI chat and model selection" /></a>
+<a href="https://github.com/SNavudeepRamcharan/Free-Fire-Sensi-APP"><img src="./assets/sensi-card.svg" width="48%" alt="SensiForge — Device-based sensitivity profiles" /></a>
+<a href="https://github.com/SNavudeepRamcharan/quiz"><img src="./assets/quiz-card.svg" width="48%" alt="Quiz System — Web quiz interface and score tracking" /></a>
 </p>
 
 - **[Open the quiz website](https://snavudeepramcharan.github.io/quiz/)**
@@ -22,8 +22,8 @@ I'm interested in practical **AI applications**, **Android development**, and **
 ## Computer systems & coursework
 
 <p align="center">
-<a href="https://github.com/SNavudeepRamcharan/OS"><img src="./assets/os.svg" width="48%" alt="Operating Systems — C implementations and execution outputs" /></a>
-<a href="https://github.com/SNavudeepRamcharan/Computer-Arcetecture"><img src="./assets/arch.svg" width="48%" alt="Computer Architecture — Assessments and assembly lab outputs" /></a>
+<a href="https://github.com/SNavudeepRamcharan/OS"><img src="./assets/os-card.svg" width="48%" alt="Operating Systems — C implementations and execution outputs" /></a>
+<a href="https://github.com/SNavudeepRamcharan/Computer-Arcetecture"><img src="./assets/arch-card.svg" width="48%" alt="Computer Architecture — Assessments and assembly lab outputs" /></a>
 </p>
 
 | Subject | Explore |
